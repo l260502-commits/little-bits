@@ -1,6 +1,11 @@
 #include <iostream>
 using namespace std;
 
+int Fun(n){
+  if (n==0)
+    return 0;
+  return Fun(n-1)+ Fun(n-2);
+}
 int main(){
   string name;
   cout << "Enter your name: ";
